@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة تحسين محركات البحث (SEO Plan) - معهد انتشار العلم للتدريب</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Cairo', sans-serif; 
+            background-color: #0b0f19; 
+            color: #f1f5f9; 
+            overflow-x: hidden;
+        }
+
+        /* Animations & Custom Classes */
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.4), 0 0 5px rgba(59, 130, 246, 0.2); }
+            50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.8), 0 0 15px rgba(59, 130, 246, 0.4); }
+        }
+
+        @keyframes watermarkFloat {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-8px) scale(1.05); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { border-color: rgba(59, 130, 246, 0.3); }
+            50% { border-color: rgba(245, 158, 11, 0.7); }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animate-watermark {
+            animation: watermarkFloat 4s ease-in-out infinite, pulseGlow 3s ease-in-out infinite;
+        }
+
+        .card-glow {
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-glow:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: rgba(59, 130, 246, 0.5);
+            box-shadow: 0 15px 30px -10px rgba(59, 130, 246, 0.3);
+            background: rgba(30, 41, 59, 0.6);
+        }
+
+        .border-glowing {
+            animation: borderGlow 4s infinite;
+        }
+
+        /* Scroll Animation helpers */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Logo Rounded Corner Curving styling */
+        .logo-curved {
+            border-radius: 1.5rem;
+            object-fit: cover;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="relative min-h-screen selection:bg-blue-600 selection:text-white pb-20">
+
+    <!-- Glowing Watermark Widget -->
+    <a href="https://richline.sa/" target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-50 animate-watermark bg-[#1e293b] p-2 rounded-2xl flex items-center justify-center cursor-pointer transition-transform hover:scale-110 active:scale-95 border border-blue-500/50" 
+       title="زيارة Richline Agency">
+        <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Watermark" class="w-12 h-12 rounded-xl object-cover">
+        <span class="absolute -top-1 -left-1 flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+        </span>
+    </a>
+
+    <!-- Top Glow Header Effect -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-blue-950/20 to-transparent blur-3xl -z-10 pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Cover Header Section -->
+        <header class="flex flex-col items-center text-center mb-16 relative reveal active">
+            <!-- Animated Top Logo -->
+            <div class="relative group mb-6">
+                <div class="absolute -inset-1.5 bg-gradient-to-r from-blue-600 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-70 transition duration-1000 group-hover:duration-200"></div>
+                <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Logo" class="logo-curved w-28 h-28 relative animate-float shadow-xl mx-auto">
+            </div>
+
+            <!-- Double Badges to avoid cluttering -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-6">
+                <div class="inline-flex items-center justify-center gap-2 bg-slate-800/80 border border-slate-700 rounded-full px-4 py-1.5 text-xs font-bold text-amber-500 tracking-wider uppercase">
+                    ⚡ شريك النمو المعتمد لـ معهد انتشار العلم
+                </div>
+                <div class="inline-flex items-center justify-center gap-2 bg-blue-950/80 border border-blue-800/50 rounded-full px-4 py-1.5 text-xs font-bold text-blue-400 tracking-wider">
+                    📄 خطة رقم (5444)
+                </div>
+            </div>
+            
+            <!-- Optimized Title (No overlapping, correct spacing for Arabic words) -->
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-100 to-slate-400 leading-relaxed md:leading-snug mb-6 px-4">
+                خطة تحسين محركات البحث (SEO Plan)
+            </h1>
+            <p class="text-lg md:text-xl text-blue-400 font-medium max-w-3xl mx-auto mb-2">
+                لمدة 3 أشهر لموقع معهد انتشار العلم للتدريب
+            </p>
+            <div class="h-1 w-24 bg-gradient-to-r from-blue-500 to-amber-500 mx-auto mt-6 rounded-full"></div>
+        </header>
+
+        <!-- Introduction Section -->
+        <section class="mb-16 reveal">
+            <div class="card-glow rounded-3xl p-8 md:p-12 relative overflow-hidden border-glowing">
+                <!-- Background ambient design -->
+                <div class="absolute top-0 right-0 w-48 h-48 bg-blue-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-6 flex items-center gap-3">
+                    <span class="text-blue-500">⭐</span> مقدمة
+                </h2>
+                
+                <p class="text-slate-300 leading-relaxed text-lg mb-6">
+                    تهدف هذه الخطة إلى تحسين ظهور موقع معهد انتشار العلم للتدريب في نتائج محركات البحث داخل المملكة العربية السعودية، وزيادة عدد الزيارات العضوية المستهدفة، وتحسين معدلات التحويل، وبناء حضور رقمي قوي في قطاع التدريب والتعليم الإلكتروني.
+                </p>
+
+                <p class="text-slate-400 text-sm mb-6 font-bold">تعتمد الخطة على المحاور الأساسية التالية:</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-6">
+                    <div class="p-4 rounded-2xl bg-slate-900/50 border border-slate-800 text-center">
+                        <span class="text-2xl block mb-1">⚙️</span>
+                        <span class="text-xs text-slate-300 font-bold">تحسين السيو التقني (Technical SEO)</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/50 border border-slate-800 text-center">
+                        <span class="text-2xl block mb-1">🧱</span>
+                        <span class="text-xs text-slate-300 font-bold">تحسين السيو الداخلي (On-Page SEO)</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/50 border border-slate-800 text-center">
+                        <span class="text-2xl block mb-1">✍️</span>
+                        <span class="text-xs text-slate-300 font-bold">بناء محتوى احترافي</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/50 border border-slate-800 text-center">
+                        <span class="text-2xl block mb-1">📍</span>
+                        <span class="text-xs text-slate-300 font-bold">تحسين الظهور المحلي</span>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-900/50 border border-slate-800 text-center">
+                        <span class="text-2xl block mb-1">🔗</span>
+                        <span class="text-xs text-slate-300 font-bold">بناء الروابط الخلفية</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between border-t border-slate-800 pt-6 gap-4">
+                    <div class="p-4 rounded-2xl bg-blue-950/40 border border-blue-800/30 flex items-center gap-3">
+                        <span class="text-2xl">⏳</span>
+                        <div>
+                            <span class="text-xs text-slate-400 block">مدة التنفيذ المقررة:</span>
+                            <span class="text-sm font-bold text-blue-400">90 يوم (3 أشهر)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Objectives -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-blue-600/20 text-blue-400 text-2xl font-bold border border-blue-500/30">١</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">أهداف الخطة</h2>
+                    <p class="text-slate-400 text-sm mt-1">المستهدفات الرئيسية المراد تحقيقها خلال أول 3 أشهر من العمل</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">📈</span>
+                    <h3 class="text-white font-bold text-base mb-2">زيادة الظهور العضوي</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">تحقيق نمو قوي في ظهور صفحات الموقع بمحركات البحث بنسبة تتراوح بين 100% إلى 150%.</p>
+                </div>
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">🎯</span>
+                    <h3 class="text-white font-bold text-base mb-2">تحسين ترتيب الكلمات</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">تحسين تصنيف ومواقع الكلمات المفتاحية المستهدفة والوصول لمراتب الصدارة.</p>
+                </div>
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">🚀</span>
+                    <h3 class="text-white font-bold text-base mb-2">رفع الزيارات المؤهلة</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">جذب فئات نوعية من الزوار ذوي الاهتمام المباشر بالتسجيل (Qualified Traffic).</p>
+                </div>
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">📝</span>
+                    <h3 class="text-white font-bold text-base mb-2">زيادة طلبات التسجيل</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">رفع حجم طلبات التسجيل الفعلي والاستفسارات الواردة عبر صفحات الهبوط والدورات.</p>
+                </div>
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">💻</span>
+                    <h3 class="text-white font-bold text-base mb-2">تحسين تجربة المستخدم</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">تطوير وتحسين تجربة التصفح الداخلية للموقع ورفع سرعة الاستجابة للهواتف.</p>
+                </div>
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow">
+                    <span class="text-3xl block mb-3">🧱</span>
+                    <h3 class="text-white font-bold text-base mb-2">بناء أساس للتوسع طويل المدى</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">خلق بنية داخلية قوية وأرشفة سليمة تسمح للموقع بالتوسع العضوي المستمر مستقبلاً.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 1: Foundation -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-amber-600/20 text-amber-500 text-2xl font-bold border border-amber-500/30">٢</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">الشهر الأول — مرحلة التأسيس والتحسين التقني</h2>
+                    <p class="text-slate-400 text-sm mt-1">الهدف: تهيئة الموقع لمحركات البحث وتحسين البنية التقنية والداخلية</p>
+                </div>
+            </div>
+
+            <!-- Week by Week inside Month 1 -->
+            <div class="space-y-8">
+                <!-- Week 1 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-blue-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الأول</span>
+                        <h3 class="text-xl font-extrabold text-white">التحليل والفحص الشامل</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Task 1 -->
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-blue-400 font-bold text-sm mb-2">1. تحليل الموقع بالكامل:</h4>
+                            <p class="text-xs text-slate-400 mb-2">دراسة المشاكل الفنية والهيكلية وتضمين الفحوصات التالية:</p>
+                            <ul class="text-[11px] text-slate-300 space-y-1">
+                                <li>• مراجعة الصفحات المؤرشفة.</li>
+                                <li>• اكتشاف مشاكل الزحف والأرشفة المعطلة.</li>
+                                <li>• مراجعة هيكلة ومسارات صفحات الموقع.</li>
+                                <li>• تحليل سرعة التحميل والتهيئة الفنية.</li>
+                                <li>• اكتشاف وفلترة الصفحات الضعيفة أو المكررة.</li>
+                            </ul>
+                        </div>
+                        <!-- Task 2 -->
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-blue-400 font-bold text-sm mb-2">2. تحليل المنافسين:</h4>
+                            <p class="text-xs text-slate-400 mb-2">رصد وفحص تجارب المنافسين داخل السوق السعودي للتدريب:</p>
+                            <ul class="text-[11px] text-slate-300 space-y-1">
+                                <li>• دراسة وفحص الكلمات المفتاحية المستهدفة.</li>
+                                <li>• تحليل ومقارنة جودة المحتوى التعليمي لديهم.</li>
+                                <li>• دراسة وفلترة صفحات الهبوط الأعلى تحويلاً.</li>
+                                <li>• تحليل بنية المواقع المنافسة ومساراتها.</li>
+                                <li>• تحليل وفهم مصادر الزيارات والترافيك لديهم.</li>
+                            </ul>
+                        </div>
+                        <!-- Task 3 -->
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-blue-400 font-bold text-sm mb-2">3. إعداد خطة الكلمات المفتاحية:</h4>
+                            <p class="text-xs text-slate-400 mb-2">تصنيف الكلمات المستهدفة بدقة بناءً على نية البحث:</p>
+                            <ul class="text-[11px] text-slate-300 space-y-2">
+                                <li><strong class="text-emerald-400">كلمات تجارية:</strong> دورات معتمدة أونلاين، دورة Excel مع شهادة، دورة Power BI، دورات الموارد البشرية، دورات الإدارة، دورات السكرتارية التنفيذية.</li>
+                                <li><strong class="text-blue-400">كلمات تعليمية:</strong> كيف أبدأ تحليل البيانات، أفضل الدورات المهنية، أفضل مهارات مطلوبة في سوق العمل السعودي.</li>
+                                <li><strong class="text-amber-500">كلمات محلية:</strong> دورات بالرياض، دورات بجدة، دورات بالمدام، معهد تدريب معتمد بالسعودية.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 2 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-amber-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-amber-500/20 text-amber-500 px-3 py-1 rounded-full text-xs font-black">الأسبوع الثاني</span>
+                        <h3 class="text-xl font-extrabold text-white">تحسين السيو التقني (Technical SEO)</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs text-slate-300">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="font-bold text-white mb-2">🚀 1. تحسين سرعة الموقع:</h4>
+                            <p class="text-slate-400">ضغط ملفات الصور وتقليص حجمها، تحويل صيغ الصور إلى WebP، تفعيل ميزة التحميل الكسول (Lazy Loading)، تحسين وضغط ملفات CSS و JavaScript، للوصول لأسرع وقت تحميل ممكن لصفحات الموقع.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="font-bold text-white mb-2">⚡ 2. تحسين Core Web Vitals:</h4>
+                            <p class="text-slate-400">التركيز على تحسين سرعة تحميل أولى الكتل النصية والصورية الكبرى بالموقع، تحسين معدلات الاستقرار البصري ومنع انزياح العناصر، ورفع سرعة استجابة المستخدم وتفاعله مع العناصر.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="font-bold text-white mb-2">🔍 3. تحسين الأرشفة والزحف:</h4>
+                            <p class="text-slate-400">إنشاء وتفعيل خريطة موقع XML Sitemap وتغذية Google Search Console بها، تحسين توجيهات ملف Robots.txt، إضافة وسم Canonical Tags لتلافي التكرار، ومعالجة الصفحات المكسورة (Error 404).</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="font-bold text-white mb-2">📱 4. تحسين تجربة الهواتف:</h4>
+                            <p class="text-slate-400">تحسين توافق التصميم المتجاوب على شاشات الهواتف بجميع مقاساتها، وتسهيل تصفح الأقسام والوصول السلس والمباشر لخدمات الدعم الفني وطلبات الحجز.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-emerald-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الثالث</span>
+                        <h3 class="text-xl font-extrabold text-white">تحسين السيو الداخلي (On-Page SEO)</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-sm mb-2">🗂️ تحسين صفحات الدورات:</h4>
+                            <p class="text-xs text-slate-400 mb-2">إجراء تعديلات نصية ودلالية شاملة على الصفحات، من خلال:</p>
+                            <ul class="text-xs text-slate-300 space-y-1">
+                                <li>• تحسين العناوين الرئيسية للصفحات لغوياً ودلالياً.</li>
+                                <li>• كتابة Meta Titles مخصصة واحترافية تجلب نقرات أعلى.</li>
+                                <li>• صياغة Meta Descriptions فريدة وجاذبة للطلاب.</li>
+                                <li>• تحسين وبناء العناوين الفرعية والهيكلية (H1-H2-H3).</li>
+                                <li>• توزيع الكلمات المفتاحية بكثافة طبيعية خالية من حشو الكلمات.</li>
+                                <li>• إثراء المحتوى النصي بوصف وافٍ لكل دورة وحقيبة تدريبية.</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-sm mb-2">📊 إضافة البيانات المنظمة (Schema Markup):</h4>
+                            <p class="text-xs text-slate-400 mb-2">إدراج الأكواد التعريفية الذكية للظهور في نتائج البحث الغنية لمتصفحي جوجل:</p>
+                            <ul class="text-xs text-slate-300 space-y-1">
+                                <li>• Course Schema (لتفاصيل الدورات).</li>
+                                <li>• FAQ Schema (لأقسام الأسئلة الشائعة).</li>
+                                <li>• Organization Schema (لبيانات معهد انتشار العلم).</li>
+                                <li>• Breadcrumb Schema (لمسار الصفحات العلوي).</li>
+                                <li>• Review Schema (لعرض تقييمات الطلاب والنجوم).</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-sm mb-2">🖼️ تحسين الصور داخل الصفحات:</h4>
+                            <p class="text-xs text-slate-400 mb-2">تهيئة صور الدورات والخدمات لمحركات البحث عن الصور من خلال:</p>
+                            <ul class="text-xs text-slate-300 space-y-1">
+                                <li>• إضافة النص البديل (Alt Text) المتوافق مع محتوى الصورة والكلمة المفتاحية.</li>
+                                <li>• تسمية ملفات الصور الرقمية بأسماء واضحة تدل على محتواها.</li>
+                                <li>• ضبط وضغط الحجم الكلي والحد من العرض غير المتناسب.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-purple-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الرابع</span>
+                        <h3 class="text-xl font-extrabold text-white">تحسين الهيكلة الداخلية</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-purple-400 font-bold text-sm mb-3">📂 إنشاء صفحات تصنيف رئيسية:</h4>
+                            <p class="text-xs text-slate-400 mb-4">تجميع وتنظيم صفحات الموقع تحت تصنيفات رئيسية شاملة لتسهيل زحف محركات البحث وتشمل الصفحات المقترحة:</p>
+                            <div class="grid grid-cols-2 gap-3 text-xs text-slate-300">
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات معتمدة</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات الموارد البشرية</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات الإدارة</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات تحليل البيانات</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات الذكاء الاصطناعي</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات الحاسب الآلي</div>
+                                <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• دورات السكرتارية</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-purple-400 font-bold text-sm mb-3">🔗 تحسين الربط الداخلي:</h4>
+                            <p class="text-xs text-slate-400 mb-3">توجيه قوة ونفوذ الصفحات وتوزيعها بشكل ذكي داخل الموقع (Link Juice) عن طريق ربط:</p>
+                            <ul class="text-xs text-slate-300 space-y-2">
+                                <li class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• ربط وتضمين صفحات الدورات مباشرة داخل المقالات التعليمية ذات الصلة.</li>
+                                <li class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• ربط المقالات التعليمية بصفحات التصنيفات الكبرى للمعهد.</li>
+                                <li class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">• ربط الدورات ذات العلاقة ببعضها لزيادة بقاء المتصفح وتسهيل خياراته.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 1 Deliverables -->
+            <div class="mt-8 bg-slate-900/60 border border-slate-800 rounded-3xl p-6">
+                <h4 class="text-emerald-400 font-bold text-base mb-3">📊 مخرجات ونتائج الشهر الأول المتوقعة:</h4>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-center text-xs text-slate-300">
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• تحسين البنية التقنية بالكامل.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• رفع سرعة وجودة الأرشفة لصفحات المعهد.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• تحسين تجربة المراجع والمستخدم.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• تجهيز الموقع وتهيئته للتوسع بالمحتوى.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• تحسين وتهيئة الصفحات الأساسية.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 2: Content Expansion -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-emerald-600/20 text-emerald-500 text-2xl font-bold border border-emerald-500/30">٣</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">الشهر الثاني — مرحلة بناء المحتوى والتوسع العضوي</h2>
+                    <p class="text-slate-400 text-sm mt-1">الهدف: بناء سلطة موضوعية قوية في نتائج البحث وزيادة الصفحات المستهدفة</p>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Week 1 & 2 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-blue-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الأول والثاني</span>
+                        <h3 class="text-xl font-extrabold text-white">إطلاق المحتوى التخصصي والتعليمي</h3>
+                    </div>
+
+                    <div class="bg-slate-950/40 p-5 rounded-2xl border border-slate-800 mb-6">
+                        <h4 class="text-amber-500 font-bold text-sm mb-3">📝 المتطلبات والمستهدفات الفنية لإنتاج المحتوى:</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center text-xs text-slate-300">
+                            <div class="p-4 bg-slate-900/40 rounded-xl border border-slate-800">12 مقال SEO متوافق مع شروط محركات البحث</div>
+                            <div class="p-4 bg-slate-900/40 rounded-xl border border-slate-800">4 صفحات هبوط مخصصة ومحسنة كلياً</div>
+                            <div class="p-4 bg-slate-900/40 rounded-xl border border-slate-800">2 دليل تعليمي وتثقيفي شامل ومفصل</div>
+                        </div>
+                    </div>
+
+                    <h4 class="text-white font-bold text-sm mb-3">📑 الموضوعات المقترحة للتغطية والنشر:</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h5 class="text-blue-400 font-bold mb-2">📊 تحليل البيانات</h5>
+                            <p class="text-slate-400">• كيف تبدأ في تحليل البيانات</p>
+                            <p class="text-slate-400 mt-1">• أفضل شهادات Power BI</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h5 class="text-amber-500 font-bold mb-2">💼 الإدارة</h5>
+                            <p class="text-slate-400">• أفضل المهارات الإدارية</p>
+                            <p class="text-slate-400 mt-1">• مهارات السكرتارية التنفيذية</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h5 class="text-emerald-400 font-bold mb-2">🤖 الذكاء الاصطناعي</h5>
+                            <p class="text-slate-400">• استخدام الذكاء الاصطناعي في بيئة العمل</p>
+                            <p class="text-slate-400 mt-1">• أهم أدوات الذكاء الاصطناعي الحديثة</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h5 class="text-purple-400 font-bold mb-2">👤 الموارد البشرية</h5>
+                            <p class="text-slate-400">• أفضل دورات HR في السعودية</p>
+                            <p class="text-slate-400 mt-1">• المهارات المطلوبة في الموارد البشرية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-amber-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-amber-500/20 text-amber-500 px-3 py-1 rounded-full text-xs font-black">الأسبوع الثالث</span>
+                        <h3 class="text-xl font-extrabold text-white">تحسين معدل التحويل (CRO)</h3>
+                    </div>
+
+                    <p class="text-xs text-slate-300 mb-4 leading-relaxed">تحسين واجهات الموقع وتجربة الاستخدام لزيادة معدل تحويل الزائر إلى طالب فعلي مسجل بالمعهد، ويشمل:</p>
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-4 text-center text-xs text-slate-300">
+                        <div class="p-3 bg-slate-950/40 rounded-xl border border-slate-800">• إضافة زر واتساب ثابت وسهل الوصول.</div>
+                        <div class="p-3 bg-slate-950/40 rounded-xl border border-slate-800">• تحسين وتبسيط نماذج الحجز والتسجيل.</div>
+                        <div class="p-3 bg-slate-950/40 rounded-xl border border-slate-800">• إضافة تقييمات وآراء العملاء الحقيقية.</div>
+                        <div class="p-3 bg-slate-950/40 rounded-xl border border-slate-800">• إضافة وعرض شهادات المتدربين السابقين.</div>
+                        <div class="p-3 bg-slate-950/40 rounded-xl border border-slate-800">• تحسين أزرار الدعوة للإجراء (CTA) وتغيير تموضعها.</div>
+                    </div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-emerald-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الرابع</span>
+                        <h3 class="text-xl font-extrabold text-white">تحسين الظهور المحلي (Local SEO)</h3>
+                    </div>
+
+                    <p class="text-xs text-slate-300 mb-4 leading-relaxed">تنفيذ تهيئة السيو المحلي لربط المعهد بالمدن السعودية الحيوية وتوليد اتصالات جغرافية وثيقة، ويشمل:</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-xs mb-2">🗺️ تحسين النشاط التجاري والمواقع:</h4>
+                            <p class="text-xs text-slate-400 leading-relaxed">تحديث وتحسين بيانات النشاط التجاري والمواقع عبر الخرائط، وتحسين جودة وتقييمات الظهور المحلي للمعهد داخل جميع مدن ومحافظات المملكة.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-xs mb-2">📌 إنشاء صفحات المدن المستهدفة:</h4>
+                            <p class="text-xs text-slate-400 leading-relaxed">بناء صفحات هبوط محلية متخصصة ومبوبة لخدمة المدن المستهدفة وتسهيل وصول محركات البحث لخدمات المعهد المتاحة بها.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-xs mb-2">🖥️ الصفحات المحلية المقترحة:</h4>
+                            <div class="grid grid-cols-2 gap-2 text-[10px] text-slate-300">
+                                <div class="p-2 bg-slate-900 rounded-xl border border-slate-800">• دورات بالرياض</div>
+                                <div class="p-2 bg-slate-900 rounded-xl border border-slate-800">• دورات بجدة</div>
+                                <div class="p-2 bg-slate-900 rounded-xl border border-slate-800">• دورات بالدمام</div>
+                                <div class="p-2 bg-slate-900 rounded-xl border border-slate-800">• دورات أونلاين بالسعودية</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Month 2 Deliverables -->
+            <div class="mt-8 bg-slate-900/60 border border-slate-800 rounded-3xl p-6">
+                <h4 class="text-emerald-400 font-bold text-base mb-3">📊 مخرجات ونتائج الشهر الثاني المتوقعة:</h4>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs text-slate-300">
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• زيادة ملحوظة بمعدل أرشفة صفحات المعهد.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• بدء ظهور الكلمات الطويلة (Long Tail Keywords) في نتائج البحث.</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• تحسين فرص وقدرة الحصول على عملاء محتملين (Leads).</div>
+                    <div class="p-3 bg-slate-950/50 rounded-xl border border-slate-800/80">• زيادة التفاعل وبقاء المستخدمين داخل صفحات الموقع.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 3: Authority Building -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-indigo-600/20 text-indigo-400 text-2xl font-bold border border-indigo-500/30">٤</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">الشهر الثالث — مرحلة بناء السلطة والتوسع</h2>
+                    <p class="text-slate-400 text-sm mt-1">الهدف: رفع قوة الموقع وزيادة الثقة والظهور التنافسي أمام المعاهد الأخرى</p>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Week 1 & 2 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-blue-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الأول والثاني</span>
+                        <h3 class="text-xl font-extrabold text-white">بناء الروابط الخلفية والظهور الخارجي (Off-Page SEO)</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs text-slate-300">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-blue-400 font-bold text-sm mb-3">🛠️ الأنشطة والمستهدفات الخارجية:</h4>
+                            <p class="text-slate-400 mb-3">رفع موثوقية نطاق الموقع وقوته (Domain Authority) عبر محركات البحث من خلال:</p>
+                            <ul class="space-y-2 list-disc pr-3">
+                                <li>بناء 10–15 رابط خلفي (Backlink) عالي الجودة متوافق مع شروط جوجل للربط.</li>
+                                <li>نشر مقالات تخصصية خارجية وجيست بوستس في المدونات والمواقع الشهيرة.</li>
+                                <li>بناء روابط خارجية طبيعية من منصات ومواقع سعودية وتعليمية كبرى.</li>
+                                <li>تحسين سمعة وظهور العلامة التجارية للمعهد على الشبكة العنكبوتية.</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-blue-400 font-bold text-sm mb-3">🔗 مصادر بناء الروابط المقترحة:</h4>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="p-3 bg-slate-900 rounded-xl border border-slate-850">• مواقع تعليمية تخصصية</div>
+                                <div class="p-3 bg-slate-900 rounded-xl border border-slate-850">• أدلة الأعمال السعودية المشهورة</div>
+                                <div class="p-3 bg-slate-900 rounded-xl border border-slate-850">• مواقع وبوابات الموارد البشرية</div>
+                                <div class="p-3 bg-slate-900 rounded-xl border border-slate-850">• منصات الأعمال السعودية الكبرى</div>
+                                <div class="p-3 bg-slate-900 rounded-xl border border-slate-850" class="col-span-2 text-center">• مقالات ومدونات متخصصة بشؤون العمل والتدريب</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-amber-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-amber-500/20 text-amber-500 px-3 py-1 rounded-full text-xs font-black">الأسبوع الثالث</span>
+                        <h3 class="text-xl font-extrabold text-white">التوسع بالمحتوى المقارن والمتكامل</h3>
+                    </div>
+
+                    <p class="text-xs text-slate-300 mb-4 leading-relaxed">تكثيف عملية نشر المحتوى عالي الجودة لضمان أرشفة كلمات إضافية ورفع كفاءة Topical Authority من خلال:</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-300">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-amber-500 font-bold mb-2">✍️ 8 مقالات سيو إضافية:</h4>
+                            <p class="text-slate-400">تغطية مكثفة للأسئلة الأكثر بحثاً وتداولاً في مجالات السكرتارية وتصميم وتحليل البيانات.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-amber-500 font-bold mb-2">🖥️ 4 صفحات هبوط مخصصة:</h4>
+                            <p class="text-slate-400">تصميم وتثبيت صفحات ترويجية تفاعلية جديدة تستهدف كبرى العروض والمواسم بالسوق السعودي.</p>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-amber-500 font-bold mb-2">⚖️ مقالات مقارنة تخصصية:</h4>
+                            <p class="text-slate-400">نشر مقارنات هامة مثل: "الفرق بين Excel و Power BI"، "أفضل دورات الموارد البشرية"، و"أفضل المهارات المطلوبة في سوق العمل السعودي".</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-l-4 border-l-emerald-500">
+                    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+                        <span class="bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-black">الأسبوع الرابع</span>
+                        <h3 class="text-xl font-extrabold text-white">تحليل الأداء والمراجعة الفنية العميقة</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-350">
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-sm mb-3">📊 مراجعة الأداء:</h4>
+                            <ul class="space-y-1.5 list-disc pr-3">
+                                <li>تحليل ترتيب ومواقع الكلمات المفتاحية في جوجل.</li>
+                                <li>مراجعة ورصد الصفحات الأكثر جلبًا للزيارات.</li>
+                                <li>تحليل وتتبع معدلات تسجيل واستفسار الطلاب.</li>
+                                <li>تحسين وصيانة الصفحات ذات الأداء الضعيف.</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800">
+                            <h4 class="text-emerald-400 font-bold text-sm mb-3">📈 تحسين نسب النقر (CTR):</h4>
+                            <ul class="space-y-1.5 list-disc pr-3">
+                                <li>تعديل وصياغة العناوين غير الجاذبة بمحرك البحث.</li>
+                                <li>تحسين الأوصاف التعريفية وزيادة معدل ظهورها الكامل.</li>
+                                <li>تحسين مستمر لتجربة استخدام الصفحات الفنية.</li>
+                                <li>تقوية الربط الداخلي بين العناوين الجديدة والقديمة.</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-slate-950/40 rounded-2xl border border-slate-800 flex flex-col justify-center">
+                            <h4 class="text-amber-500 font-bold text-sm mb-2">🎯 نتائج الشهر الثالث المستهدفة:</h4>
+                            <p class="text-slate-400">ارتفاع ملحوظ وواضح جداً في حجم الترافيك العضوي المجاني، تحسن شامل في ترتيب ومواقع الكلمات المفتاحية بالصفحة الأولى، تصاعد عدد طلبات التسجيل العضوية، وبناء سلطة قوية ومستدامة للمعهد.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: KPIs Table -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-purple-600/20 text-purple-400 text-2xl font-bold border border-purple-500/30">٥</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">مؤشرات الأداء الرئيسية (KPIs)</h2>
+                    <p class="text-slate-400 text-sm mt-1">المعايير المعتمدة والمقاييس المستهدفة لقياس فاعلية الخطة التسويقية</p>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-3xl border border-slate-800 bg-slate-900/50 backdrop-blur-sm">
+                <table class="w-full text-right border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-800/80 text-slate-300 border-b border-slate-700">
+                            <th class="p-5 font-bold">المؤشر</th>
+                            <th class="p-5 font-bold">الهدف المطلوب تحقيقه خلال 90 يوماً</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800/50 text-slate-300">
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">زيادة الزيارات العضوية</td>
+                            <td class="p-5 text-blue-400 font-bold">100%+</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">الكلمات المتصدرة</td>
+                            <td class="p-5 text-amber-500 font-bold">30–50 كلمة بالصفحة الأولى</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">زيادة الصفحات المؤرشفة</td>
+                            <td class="p-5 text-emerald-400 font-bold">200% نمو في الأرشفة</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">تحسين معدل التحويل (CRO)</td>
+                            <td class="p-5 text-pink-400 font-bold">20%+</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">عدد الروابط الخلفية (Backlinks)</td>
+                            <td class="p-5 text-purple-400 font-bold">30+ رابط خلفي موثوق</td>
+                        </tr>
+                        <tr class="hover:bg-slate-800/20 transition-colors">
+                            <td class="p-5 font-bold text-white">زيادة مدة الجلسات وبقاء المستخدم</td>
+                            <td class="p-5 text-teal-400 font-bold">40%+ زيادة في زمن الجلسة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 6: Expected Long-Term Results -->
+        <section class="mb-20 reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-teal-600/20 text-teal-400 text-2xl font-bold border border-teal-500/30">٦</span>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-white">النتائج المتوقعة على المدى القريب والبعيد</h2>
+                    <p class="text-slate-400 text-sm mt-1">مراحل قياس نجاح الخطة وتصاعد أداء الموقع بمحركات البحث</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 3 Months -->
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow border-t-4 border-t-blue-500">
+                    <span class="text-3xl block mb-3">🗓️</span>
+                    <h3 class="text-white font-extrabold text-base mb-3">خلال 3 أشهر الأولى</h3>
+                    <ul class="text-xs text-slate-300 space-y-2">
+                        <li>• تحسن ملحوظ وملموس في مستويات الظهور العضوي للموقع.</li>
+                        <li>• بدء تصدر وتصنيف الكلمات الطويلة (Long Tail Keywords) بالمقدمة.</li>
+                        <li>• زيادة تصاعدية في حجم طلبات التسجيل المباشرة.</li>
+                    </ul>
+                </div>
+
+                <!-- 6 Months -->
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow border-t-4 border-t-amber-500">
+                    <span class="text-3xl block mb-3">🗓️</span>
+                    <h3 class="text-white font-extrabold text-base mb-3">خلال 6 أشهر</h3>
+                    <ul class="text-xs text-slate-300 space-y-2">
+                        <li>• الدخول في منافسة قوية على تصدر الكلمات البحثية متوسطة الصعوبة.</li>
+                        <li>• زيادة واضحة ومستقرة في الترافيك والزيارات العضوية اليومية.</li>
+                        <li>• تقليل كلفة الحصول على العميل والمسجل الجديد بشكل ملموس.</li>
+                    </ul>
+                </div>
+
+                <!-- 12 Months -->
+                <div class="p-6 bg-slate-900/50 border border-slate-800 rounded-3xl card-glow border-t-4 border-t-emerald-500">
+                    <span class="text-3xl block mb-3">🗓️</span>
+                    <h3 class="text-white font-extrabold text-base mb-3">خلال 12 شهر</h3>
+                    <ul class="text-xs text-slate-300 space-y-2">
+                        <li>• بناء سلطة موضوعية قوية (Topical Authority) في قطاع التدريب بالسعودية.</li>
+                        <li>• تصدر عدد كبير جداً من الكلمات البحثية التجارية الأعلى منافسة.</li>
+                        <li>• تحقيق نمو مستدام ومستمر في عمليات التسجيل العضوية والمجانية.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Recommendation & Conclusion -->
+        <section class="reveal">
+            <div class="relative rounded-3xl p-8 md:p-12 overflow-hidden bg-gradient-to-r from-slate-900 via-blue-950/40 to-slate-900 border border-blue-500/30">
+                <div class="absolute -right-20 -top-20 w-60 h-60 bg-blue-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                <div class="absolute -left-20 -bottom-20 w-60 h-60 bg-amber-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white text-center mb-6">📌 التوصيات النهائية</h2>
+                <p class="text-slate-300 text-center leading-relaxed text-base md:text-lg max-w-4xl mx-auto mb-8">
+                    لتحقيق أفضل النتائج خلال أول 90 يوم، يجب التركيز العالي على: 
+                    <strong>تنفيذ ونشر المحتوى بشكل مستمر وممنهج، تحسين الأداء التقني المستمر للموقع، تطوير وتدعيم الصفحات التجارية، بناء روابط خارجية (Backlinks) قوية وموثوقة، تحسين تجربة المستخدم الكاملة، والتركيز على متطلبات السوق السعودي والكلمات المفتاحية ذات نية الشراء المباشرة.</strong>
+                    <br><br>
+                    ومن المتوقع بعد تنفيذ هذه الخطة بدقة واحترافية أن يحقق موقع معهد انتشار العلم للتدريب نموًا ملحوظًا وثابتاً في الظهور العضوي وزيادة مستمرة في طلبات التسجيل والاستفسارات العضوية طوال الأشهر القادمة.
+                </p>
+
+                <!-- Centered Bottom Animated Logo -->
+                <div class="text-center relative">
+                    <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Agency" class="logo-curved w-20 h-20 mx-auto mb-4 hover:scale-110 transition-transform duration-300 shadow-md">
+                    <p class="text-xs text-slate-500">تم التخطيط والتنفيذ بواسطة خبراء التسويق الرقمي</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-slate-900 py-8 text-center text-slate-500 text-xs">
+        <p class="mb-2">جميع الحقوق محفوظة لدى <span class="text-slate-300 font-bold">richline agency</span> &copy; 2026</p>
+        <p>التخطيط الاستراتيجي الرقمي وبناء الهوية والريادة لمحركات البحث</p>
+    </footer>
+
+    <!-- Reveal on Scroll Script -->
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 120;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Initial call to load visible elements immediately
+        window.addEventListener("load", reveal);
+    </script>
+</body>
+</html>
